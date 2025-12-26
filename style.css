@@ -1,0 +1,24 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+    border: 3px solid rgb(123, 22, 73);
+    box-shadow: 0 0 20px rgb(22, 3, 13);
+}
+
+
+#search-btn::placeholder{
+    color:black;
+    font-weight: bold;
+   
+    
+}
+
